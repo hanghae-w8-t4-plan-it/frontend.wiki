@@ -1,4 +1,3 @@
-### 상황
 -> 상황 : 카테고리의 Header가 여러 페이지에서 여러번 사용되기에 다른 페이지마다 navigate 이 redirect 가 되지 않음.<br/>
 -> 해결 : React-Router-Dom 에서 제공되는 useLocation 함수를 이용하여 URL 마다 분기처리를 하여 다른 같은 Header 여도 다르게 아래 사진 코드로 분기처리 해줌
 
